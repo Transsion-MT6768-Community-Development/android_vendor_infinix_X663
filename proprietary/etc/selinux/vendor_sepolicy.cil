@@ -13898,7 +13898,6 @@
 (genfscon sysfs "/devices/platform/odm/odm:tran_battery/OTG_CTL" (u object_r sysfs_OTG_CTL_file ((s0) (s0))))
 
 (allow x663_otg sysfs (dir (search getattr open read)))
-(allow x663_otg sysfs (lnk_file (read getattr)))
-(allow x663_otg sysfs_switch (dir (search getattr open read)))
-(allow x663_otg sysfs_switch (file (read open getattr)))
+(allow x663_otg sysfs_extcon (dir (search getattr open read)))
+(allow x663_otg sysfs_extcon (file (read open getattr)))
 (allow x663_otg sysfs_OTG_CTL_file (file (read open getattr write)))
