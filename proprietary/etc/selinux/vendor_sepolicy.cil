@@ -13877,3 +13877,28 @@
 (typeattributeset hal_lineage_health_client (dumpstate))
 (allow hal_lineage_health_server dumpstate (fifo_file (write)))
 (allow hal_lineage_health_server dumpstate (fd (use)))
+
+(type x663_otg)
+(roletype object_r x663_otg)
+(typeattributeset domain (x663_otg))
+
+(type x663_otg_exec)
+(roletype object_r x663_otg_exec)
+(typeattributeset file_type (x663_otg_exec))
+(typeattributeset exec_type (x663_otg_exec))
+(typeattributeset vendor_file_type (x663_otg_exec))
+
+(allow init_31_0 x663_otg_exec (file (read getattr map execute open)))
+(allow init_31_0 x663_otg (process (transition)))
+(allow x663_otg x663_otg_exec (file (read getattr map execute open entrypoint)))
+(dontaudit init_31_0 x663_otg (process (noatsecure)))
+(allow init_31_0 x663_otg (process (siginh rlimitinh)))
+(typetransition init_31_0 x663_otg_exec process x663_otg)
+
+(genfscon sysfs "/devices/platform/odm/odm:tran_battery/OTG_CTL" (u object_r sysfs_OTG_CTL_file ((s0) (s0))))
+
+(allow x663_otg sysfs (dir (search getattr open read)))
+(allow x663_otg sysfs (lnk_file (read getattr)))
+(allow x663_otg sysfs_switch (dir (search getattr open read)))
+(allow x663_otg sysfs_switch (file (read open getattr)))
+(allow x663_otg sysfs_OTG_CTL_file (file (read open getattr write)))
