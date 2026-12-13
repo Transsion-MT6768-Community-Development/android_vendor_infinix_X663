@@ -13922,3 +13922,10 @@
 (dontaudit apexd_31_0 self (capability (sys_ptrace)))
 (dontaudit mtk_hal_camera shell_data_file (dir (search)))
 (dontaudit mtk_hal_camera system_data_file (dir (search)))
+
+(type hal_lineage_livedisplay_hwservice)
+(typeattributeset hwservice_manager_type hal_lineage_livedisplay_hwservice)
+(type hal_lineage_touch_hwservice)
+(typeattributeset hwservice_manager_type hal_lineage_touch_hwservice)
+(allow system_app_31_0 hal_lineage_livedisplay_hwservice (hwservice_manager (find)))
+(allow system_app_31_0 hal_lineage_touch_hwservice (hwservice_manager (find)))
