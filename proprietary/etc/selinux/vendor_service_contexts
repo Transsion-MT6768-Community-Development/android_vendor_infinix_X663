@@ -13,3 +13,4 @@ uxdetector                              u:object_r:transsion_uxdetector_service:
 uxdetectorrest                              u:object_r:transsion_uxdetectorrest_service:s0
 
 vendor.lineage.health.IChargingControl/default        u:object_r:hal_lineage_health_service:s0
+media.VTS u:object_r:media_vts_service:s0

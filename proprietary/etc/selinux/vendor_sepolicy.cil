@@ -13901,3 +13901,8 @@
 (allow x663_otg sysfs_extcon (dir (search getattr open read)))
 (allow x663_otg sysfs_extcon (file (read open getattr)))
 (allow x663_otg sysfs_OTG_CTL_file (file (read open getattr write)))
+
+(type media_vts_service)
+(roletype object_r media_vts_service)
+(allow vtservice_hidl media_vts_service (service_manager (add)))
+(allow radio_31_0 media_vts_service (service_manager (find)))
