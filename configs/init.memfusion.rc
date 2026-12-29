@@ -1,0 +1,6 @@
+# Sanitized copy of the stock memfusion init script.
+# The stock boot_completed swapon_all used swapfile_size=, which AOSP fs_mgr
+# does not support (it logs an unknown flag warning and mkswap/swapon fails);
+# zram is already enabled by init.ago.rc. Keep the early-boot module load.
+on early-boot
+    insmod /vendor/lib/modules/memfusion.ko

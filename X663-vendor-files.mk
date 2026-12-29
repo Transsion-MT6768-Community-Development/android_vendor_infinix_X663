@@ -529,7 +529,6 @@ PRODUCT_COPY_FILES += \
     vendor/infinix/X663/proprietary/etc/init/init.gps_drv.rc:vendor/etc/init/init.gps_drv.rc \
     vendor/infinix/X663/proprietary/etc/init/init.iomamager.rc:vendor/etc/init/init.iomamager.rc \
     vendor/infinix/X663/proprietary/etc/init/init.md_apps.rc:vendor/etc/init/init.md_apps.rc \
-    vendor/infinix/X663/proprietary/etc/init/init.memfusion.rc:vendor/etc/init/init.memfusion.rc \
     vendor/infinix/X663/proprietary/etc/init/init.otg.rc:vendor/etc/init/init.otg.rc \
     vendor/infinix/X663/proprietary/etc/init/init.pnpmgr.fpsgo.boost.rc:vendor/etc/init/init.pnpmgr.fpsgo.boost.rc \
     vendor/infinix/X663/proprietary/etc/init/init.pnpmgr.fre.rc:vendor/etc/init/init.pnpmgr.fre.rc \
@@ -624,7 +623,6 @@ PRODUCT_COPY_FILES += \
     vendor/infinix/X663/proprietary/etc/media_codecs_mediatek_video.xml:vendor/etc/media_codecs_mediatek_video.xml \
     vendor/infinix/X663/proprietary/etc/media_codecs_performance.xml:vendor/etc/media_codecs_performance.xml \
     vendor/infinix/X663/proprietary/etc/media_profiles_V1_0.xml:vendor/etc/media_profiles_V1_0.xml \
-    vendor/infinix/X663/proprietary/etc/memfusion2/fstab.enableswap:vendor/etc/memfusion2/fstab.enableswap \
     vendor/infinix/X663/proprietary/etc/mkshrc:vendor/etc/mkshrc \
     vendor/infinix/X663/proprietary/etc/mpe.conf:vendor/etc/mpe.conf \
     vendor/infinix/X663/proprietary/etc/mtk_omx_core.cfg:vendor/etc/mtk_omx_core.cfg \

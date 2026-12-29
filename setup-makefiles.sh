@@ -47,6 +47,8 @@ excluded_files = {
     "etc/init/hw/init.mt6768.rc",
     "etc/init/hw/factory_init.rc",
     "etc/init/hw/meta_init.rc",
+    "etc/init/init.memfusion.rc",
+    "etc/memfusion2/fstab.enableswap",
     "odm/etc/build.prop",
     "odm_dlkm/etc/build.prop",
     "vendor_dlkm/etc/build.prop",
