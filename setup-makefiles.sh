@@ -39,26 +39,33 @@ excluded_prefixes = (
     "etc/selinux/",
 )
 excluded_files = {
+    "bin/applypatch",
+    "etc/NOTICE.xml.gz",
     "etc/fstab.mt6768",
-    "etc/init/vendor_flash_recovery.rc",
-    "etc/init/chipinfo_init.rc",
+    "etc/fs_config_dirs",
+    "etc/fs_config_files",
+    "etc/group",
     "etc/init/android.hardware.keymaster@4.1-service.trustonic.rc",
-    "etc/init/trustonic.rc",
-    "etc/init/hw/init.mt6768.rc",
+    "etc/init/chipinfo_init.rc",
     "etc/init/hw/factory_init.rc",
+    "etc/init/hw/init.mt6768.rc",
     "etc/init/hw/meta_init.rc",
     "etc/init/init.memfusion.rc",
+    "etc/init/trustonic.rc",
+    "etc/init/vendor_flash_recovery.rc",
     "etc/memfusion2/fstab.enableswap",
+    "etc/passwd",
+    "etc/permissions/handheld_core_hardware.xml",
+    "lib64/libtinycompress.so",
+    "odm/etc/NOTICE.xml.gz",
     "odm/etc/build.prop",
+    "odm/etc/group",
+    "odm/etc/passwd",
+    "odm_dlkm/etc/NOTICE.xml.gz",
     "odm_dlkm/etc/build.prop",
+    "vendor_dlkm/etc/NOTICE.xml.gz",
     "vendor_dlkm/etc/build.prop",
 }
-
-def dest_for(rel: str) -> str:
-    for part in ("odm", "odm_dlkm", "vendor_dlkm"):
-        if rel.startswith(part + "/"):
-            return part + "/" + rel[len(part) + 1:]
-    return "vendor/" + rel
 
 entries = []
 seen_dest = set()
@@ -90,7 +97,7 @@ for raw in files_list.read_text().splitlines():
     if not src.is_file():
         sys.exit(f"error: proprietary entry is not a regular file: vendor/{rel}")
 
-    dest = dest_for(rel)
+    dest = "vendor/" + rel
     if dest in seen_dest:
         sys.exit(f"error: duplicate destination {dest}")
     seen_dest.add(dest)
