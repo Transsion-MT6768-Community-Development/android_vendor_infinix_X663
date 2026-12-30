@@ -54,6 +54,21 @@ mka bacon -j$(nproc --all)
 After changing `proprietary-files.txt`, re-extract with `extract-files.sh` and regenerate
 `X663-vendor-files.mk` with `setup-makefiles.sh`.
 
+## 📝 Commit conventions
+
+- One atomic commit per single logical change; push every commit immediately to `origin`.
+- Do not add explanatory lines/comments about an error or fix to source files; keep diagnostic context in the commit message only.
+- Commit message format (first line is the short commit heading):
+
+```text
+<short commit heading>
+
+File changed: <paths>
+Error: <observed error or N/A>
+Why it happened: <root cause>
+Fix: <change and verification>
+```
+
 ## ⚖️ Licensing
 
 Original makefiles, scripts, and documentation are licensed under **Apache-2.0** (see `LICENSE` and `NOTICE`).
